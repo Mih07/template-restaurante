@@ -10,7 +10,7 @@ function App() {
   const total = carrinho.reduce((soma, item) => soma + item.preco, 0);
 
   // --- DADOS ---
-  const restaurante = { nome: "Restaurante Nossa Casa", cor: "#d66458", fone: "551145263343" };
+  const restaurante = { nome: "Restaurante", cor: "#d66458", fone: "5511971128269" };
   
   const produtos = [
     { id: 1, nome: "Opção 1", precos: {P:22.00, M:25.00, G:28.00}, categoria: "Marmitas", destaque: false, desc: "Arroz, feijão, linguiça refogada com batata.", imagem: "/opcao1.png" },
@@ -53,7 +53,7 @@ function App() {
     <div className="container">
       <header className="header-dinamico">
         <div className="header-content">
-          <img src="/logo.png" alt="Logo" className="logo-restaurante" />
+          <img src="/logo" alt="Logo" className="logo-restaurante" />
           <div className="header-info">
             <h1>{restaurante.nome}</h1>
             <div className="status-container">
