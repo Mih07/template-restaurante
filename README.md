@@ -1,16 +1,22 @@
-# React + Vite
+# 🍱 Restaurante - Cardápio Semanal Dinâmico
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Este é um sistema de cardápio digital especializado para negócios de refeições diárias (marmitarias). O grande diferencial deste projeto é a **lógica de exibição por data**, que altera automaticamente os pratos visíveis de acordo com o dia da semana.
 
-Currently, two official plugins are available:
+## 🌟 O Diferencial Técnico
+Diferente de um cardápio estático, este projeto utiliza o objeto `Date()` do JavaScript para identificar o dia atual e filtrar o array de produtos em tempo real. Isso evita que o cliente peça um prato que só está disponível em outros dias, reduzindo erros e cancelamentos.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ Funcionalidades
+- **Filtro Automático por Dia:** Exibe apenas as opções disponíveis para o dia corrente (Segunda a Sexta).
+- **Seção de Destaques:** Carrossel horizontal para promover os pratos principais do dia.
+- **Tamanhos P, M e G:** Sistema de seleção de tamanho com atualização dinâmica de preço no carrinho.
+- **Integração com WhatsApp:** Envio da lista de itens escolhidos diretamente para o atendente.
 
-## React Compiler
+## 🛠️ Tecnologias
+- **React.js**: Gerenciamento de estado (useState) para o carrinho e filtros.
+- **Vite**: Performance otimizada para carregamento mobile.
+- **JavaScript (ES6+)**: Lógica de filtros e manipulação de arrays (`filter`, `map`, `reduce`).
+- **CSS Flexbox**: Layout adaptável para qualquer tamanho de tela.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Acesse
+https://template-restaurante-three.vercel.app/
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
